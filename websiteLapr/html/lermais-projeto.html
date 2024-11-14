@@ -42,23 +42,26 @@
     <div class="container">
         <section class="product-info bg-white p-5 rounded shadow-lg text-center">
             <h2 class="mb-4 text-primary font-weight-bold">Sobre o dAIgnose</h2>
-            <p class="lead">
-                <strong>dAIgnose</strong> é um software médico inovador criado para análise precisa de exames clínicos, proporcionando diagnósticos exatos e confiáveis. Esta ferramenta permite que hospitais processem um maior número de exames com mais eficiência e precisão, contribuindo para a qualidade dos serviços hospitalares e aumentando a confiança dos pacientes.
+            <p class="product-text">
+                <strong>dAIgnose</strong> é um software médico criado para a análise precisa de exames clínicos, emitindo diagnósticos exatos e de confiança. Através desta ferramenta, os Hospitais poderão processar uma maior quantidade de exames num menor intervalo tempo e com mais exatidão, melhorando a eficiência. 
             </p>
-            <p class="small text-muted">
-                Segundo a OMS, cerca de 2,6 milhões de pessoas morrem anualmente devido à negligência médica, enquanto 138 milhões são prejudicadas. Com o dAIgnose, buscamos reduzir esses números através de tecnologia de ponta.
+            <p class="oms-highlight">
+                Segundo a OMS, cerca de 2,6 
+                    milhões de doentes morrem todos os anos devido à negligência médica e outros 138 
+                    milhões são prejudicados. 
             </p>
 
             <h3 class="mt-5 text-secondary">Benefícios da Plataforma</h3>
-            <ul class="list-unstyled text-left mx-auto" style="max-width: 600px;">
-                <li class="my-3">🔹 Reduz a carga horária dos profissionais de saúde, permitindo que se concentrem em tarefas mais complexas e no atendimento direto ao paciente.</li>
-                <li class="my-3">🔹 Melhora a consistência na interpretação de exames, evitando variações devido a diferentes profissionais de saúde.</li>
-                <li class="my-3">🔹 Aumenta a capacidade de processamento de exames, útil em situações de alta demanda, como pandemias.</li>
+            <ul class="list-unstyled text-left mx-auto benefits-list">
+                <li class="my-3">🔹 Reduz a carga horária dos profissionais de saúde, permitindo que se concentrem em tarefas mais complexas e no atendimento direto ao doente.</li>
+                <li class="my-3">🔹 Melhora a consistência na interpretação de exames, evitando  situações de diagnósticos errados.</li>
+                <li class="my-3">🔹 Aumenta a capacidade de processamento de exames, útil em situações de alta procura, como pandemias.</li>
             </ul>
 
             <h3 class="mt-5 text-secondary">A nossa App</h3>
-            <p class="lead">
-                A dAIgnose vai além da otimização de exames médicos. Criámos uma aplicação gratuita para que pacientes acompanhem em tempo real o status dos seus exames e sejam notificados quando os resultados estiverem disponíveis. Consultas também podem ser marcadas diretamente na app.
+            <p class="product-text">
+                A dAIgnose não veio só revolucionar a forma como os exames médicos são processados: Viemos também oferecer ajuda aos doentes que aguardam por estes exames. Criamos assim, uma App Gratuita que permitirá que estes doentes acompanhem em tempo real o estado do seu exame. Quando o exame estiver concluído, o doente será notificado que os resultados do seu exame foram enviados para o seu médico de família. Estas consultas  
+                    poderão ser marcadas pela aplicação.
             </p>
             
             <!-- Imagem da App -->
@@ -73,125 +76,60 @@
 <!-- Fim da Seção Principal -->
 
 <style>
-    .product-info {
-        background-color: #ffffff;
+    /* Estilo Principal para Texto */
+    .product-text, .benefits-list li {
+        font-size: 1rem;
+        font-family: 'Arial', sans-serif;
         color: #333333;
+        line-height: 1.6;
+        margin-bottom: 1rem;
     }
+
+    /* Destaque para a Seção OMS */
+    .oms-highlight {
+        font-size: 0.9rem;
+        color: #666666;
+        font-style: italic;
+        margin-top: 1.5rem;
+        margin-bottom: 2rem;
+    }
+
+    /* Benefícios em Formato de Lista */
+    .benefits-list {
+        font-size: 1rem;
+        max-width: 600px;
+        margin: 0 auto;
+        padding-left: 0;
+    }
+
+    /* Títulos e Cabeçalho */
     .product-info h2, .product-info h3 {
         font-family: 'Arial', sans-serif;
         font-weight: bold;
-    }
-    .product-info p, .product-info li {
-        font-family: 'Arial', sans-serif;
+        color: #333333;
     }
 
+    /* Estilo de Rodapé */
     .footer_section {
-    width: 100%;
-    float: left;
-    background-color: #252525;
-    height: auto;
-    padding: 95px 0px;
-}
+        width: 100%;
+        background-color: #252525;
+        padding: 95px 0;
+    }
 
-.useful_text {
-    width: 100%;
-    font-size: 24px;
-    color: #ffffff;
-    margin-bottom: 15px;
-    font-weight: bold;
-}
+    .footer_section .footer_text, .footer_section .location_text li, .footer_section .footer_menu li {
+        font-size: 0.9rem;
+        color: #ffffff;
+    }
 
-.footer_text {
-    width: 100%;
-    float: left;
-    font-size: 14px;
-    color: #ffffff;
-    margin: 0px;
-}
+    .footer_menu li a:hover, .location_text li a:hover {
+        color: #3877fd;
+    }
 
-.footer_menu {
-    width: 100%;
-    float: left;
-}
-
-.footer_menu ul {
-    margin: 0px;
-    padding: 0px;
-}
-
-.footer_menu li {
-    font-size: 14px;
-    color: #ffffff;
-}
-
-.footer_menu li a {
-    color: #ffffff;
-}
-
-.footer_menu li a:hover {
-    color: #3877fd;
-}
-
-.dummy_text {
-    width: 30%;
-    float: left;
-    font-size: 14px;
-    color: #ffffff;
-    margin: 0px;
-}
-
-.location_text {
-    width: 100%;
-    float: left;
-}
-
-.location_text ul {
-    margin: 0px;
-    padding: 0px;
-}
-
-.location_text li {
-    font-size: 14px;
-    color: #ffffff;
-    padding: 0px 0px 5px 0px;
-}
-
-.location_text li a {
-    color: #ffffff;
-}
-
-.location_text li a:hover {
-    color: #3877fd;
-}
-
-.padding_left_10 {
-    padding-left: 10px;
-}
-
-
-/* Distância entre o cabeçalho e o conteúdo principal */
-.header_section {
-    margin-bottom: 50px;
-}
-
-/* Rodapé alinhado ao fundo */
-.footer {
-    background-color: #252525;
-    color: #ffffff;
-    padding: 20px;
-    position: fixed;
-    bottom: 0;
-    width: 100%;
-    text-align: center;
-}
-
-/* Ajustes de espaçamento */
-.main-content {
-    padding-top: 100px;
-}
-
+    /* Ajustes de Layout */
+    .header_section {
+        margin-bottom: 50px;
+    }
 </style>
-
 
     <script src="js/jquery.min.js"></script>
     <script src="js/popper.min.js"></script>
