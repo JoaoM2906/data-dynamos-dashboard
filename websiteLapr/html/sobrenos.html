@@ -3,117 +3,197 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sobre Nós - Equipa</title>
+    <title>dAIgnose</title>
+    <link rel="stylesheet" type="text/css" href="css/bootstrap.min.css">
+    <link rel="stylesheet" type="text/css" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/font-awesome/4.0.3/css/font-awesome.css">
     <style>
         body {
-            font-family: Arial, sans-serif;
+            font-family: 'Poppins', sans-serif;
             margin: 0;
             padding: 0;
             display: flex;
-            justify-content: center;
             align-items: center;
             flex-direction: column;
+            background-color: #f4f4f4;
         }
+
+        .navbar-nav .nav-link {
+            font-family: 'Poppins', sans-serif;
+            font-size: 18px;
+            color: #fff;
+        }
+
+        .navbar-light .navbar-nav .nav-link:focus,
+        .navbar-light .navbar-nav .nav-link:hover {
+            color: #3877fd;
+        }
+
+        .navbar-light .navbar-nav .active>.nav-link,
+        .navbar-light .navbar-nav .nav-link.active {
+            color: #3877fd;
+        }
+
         .team-container {
             display: flex;
-            flex-direction: row;
             justify-content: space-between;
             width: 100%;
             max-width: 1200px;
-            margin: 20px auto;
+            margin: 40px auto;
+            padding: 0 15px;
         }
+
         .team-member {
             flex: 1;
             margin: 0 10px;
             text-align: center;
+            background-color: #f0f8ff;
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            border: 2px solid #3877fd;
+            max-width: 220px;
+            height: auto;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
         }
+
         .team-member img {
-            width: 100%;
-            max-width: 150px;
+            width: 100px;
+            height: 100px;
             border-radius: 50%;
-            display: block;
-            margin: 0 auto;
+            margin-bottom: 10px;
         }
+
         .team-member h2 {
             margin: 10px 0 5px;
-            font-size: 1.2em;
+            font-size: 1.1em;
+            color: #333;
         }
+
         .team-member p {
-            font-size: 0.9em;
-            line-height: 1.5;
+            font-size: 0.85em;
+            line-height: 1.4;
             text-align: justify;
-            margin: 0 auto;
+            color: #555;
+            margin: 0;
+            padding: 0 10px;
             max-width: 200px;
         }
-        header h1 {
-            font-size: 2em;
-            margin-bottom: 10px;
-            text-align: center;
+
+        .social-icons {
+            margin-top: 10px;
+            display: flex;
+            gap: 8px;
+            justify-content: center;
         }
-        header p {
-            max-width: 800px;
-            text-align: center;
-            margin-bottom: 20px;
-            font-weight: bold;
+
+        .social-icons a {
+            color: #3877fd;
+            font-size: 16px;
+            transition: color 0.3s;
         }
-        .back-button {
-            margin-top: 20px;
-            text-align: center;
-        }
-        .back-button a {
-            display: inline-block;
-            padding: 10px 20px;
-            background-color: #000;
-            color: #fff;
-            text-decoration: none;
-            border-radius: 5px;
-            transition: background-color 0.3s;
-        }
-        .back-button a:hover {
-            background-color: #444;
+
+        .social-icons a:hover {
+            color: #333;
         }
     </style>
 </head>
 <body>
-    <header>
-        <h1 style="text-align: center;">Sobre Nós</h1>
-        <p>Somos 5 estudantes desafiados a desenvolver soluções inovadoras na área da saúde. O nosso objetivo é auxiliar profissionais com ferramentas que melhorem a precisão e eficiência dos seus diagnósticos.</p>
-    </header>
+
+    <!-- Cabeçalho com Menu -->
+    <div class="header_section">
+        <div class="container-fluid">
+            <nav class="navbar navbar-expand-lg navbar-light bg-light">
+                <div class="logo"><a href="index.html"><img src="images/textlogo.png" alt="Logo"></a></div>
+                <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ml-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">Home</a>
+                        </li>
+                        <li class="nav-item active">
+                            <a class="nav-link" href="sobrenos.html">Sobre nós</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html#objetivos">Objetivos</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html#contactar">Contactar</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="testemunhos.html">Testemunhos</a> <!-- Novo link para Testemunhos -->
+                    </ul>
+                </div>
+            </nav>
+        </div>
+    </div>
+    <!-- Fim do Cabeçalho -->
 
     <section class="team-container">
         <div class="team-member">
             <img src="images/member1.png" alt="Foto de Membro 1">
             <h2>Beatriz Pinto</h2>
             <p>Beatriz Pinto é estudante da LEI, tem 17 anos e escolheu esta área pois sempre teve curiosidade sobre o funcionamento da tecnologia. Agora que entrou neste curso, descobriu um interesse maior do que esperava. Aliado ao seu gosto por voluntariado, pretende usar os seus conhecimentos adquiridos para resolver problemas sociais.</p>
+            <div class="social-icons">
+                <a href="https://instagram.com/beatrizpinto" target="_blank" class="fa fa-instagram"></a>
+                <a href="https://twitter.com/beatrizpinto" target="_blank" class="fa fa-twitter"></a>
+                <a href="https://linkedin.com/in/beatrizpinto" target="_blank" class="fa fa-linkedin"></a>
+            </div>
         </div>
 
         <div class="team-member">
             <img src="images/member2.png" alt="Foto de Membro 2">
             <h2>José Oliveira</h2>
             <p>José Oliveira, de 18 anos, é estudante da LEI, tem uma paixão pela informática e acredita no poder inovador da mesma. Inspirado pelo avanço da inteligência artificial, criou um projeto de software de IA e machine learning para resolver problemas reais, com foco na melhoria do setor da saúde.</p>
+            <div class="social-icons">
+                <a href="https://instagram.com/joseoliveira" target="_blank" class="fa fa-instagram"></a>
+                <a href="https://twitter.com/joseoliveira" target="_blank" class="fa fa-twitter"></a>
+                <a href="https://linkedin.com/in/joseoliveira" target="_blank" class="fa fa-linkedin"></a>
+            </div>
         </div>
 
         <div class="team-member">
             <img src="images/member3.png" alt="Foto de Membro 3">
             <h2>Afonso Machado</h2>
             <p>Afonso Machado, de 18 anos, é estudante da LEI e sempre foi fascinado por tecnologia, computação e programação. Esta paixão levou-o a ingressar nesta área. Criou um projeto de IA para resolver problemas no setor da saúde, visando um futuro onde a IA possa ajudar nos momentos de maior necessidade.</p>
+            <div class="social-icons">
+                <a href="https://instagram.com/afonsomachado" target="_blank" class="fa fa-instagram"></a>
+                <a href="https://twitter.com/afonsomachado" target="_blank" class="fa fa-twitter"></a>
+                <a href="https://linkedin.com/in/afonsomachado" target="_blank" class="fa fa-linkedin"></a>
+            </div>
         </div>
 
         <div class="team-member">
             <img src="images/member4.png" alt="Foto de Membro 4">
             <h2>João Marques</h2>
             <p>João Marques, de 19 anos, é estudante da LEI e sempre foi atraído pelo mundo da tecnologia. Junta-se a este projeto com a ambição de aplicar os seus conhecimentos para criar soluções inovadoras e práticas que possam impactar positivamente a sociedade.</p>
+            <div class="social-icons">
+                <a href="https://www.instagram.com/joaomarques_29/" target="_blank" class="fa fa-instagram"></a>
+                <a href="https://x.com/29Joaomarques" target="_blank" class="fa fa-twitter"></a>
+                <a href="https://www.linkedin.com/in/jo%C3%A3o-marques-9a60b5339/" target="_blank" class="fa fa-linkedin"></a>
+            </div>
         </div>
 
         <div class="team-member">
             <img src="images/member5.png" alt="Foto de Membro 5">
-            <h2>Pedro</h2>
+            <h2>Pedro Rodrigues</h2>
             <p>Pedro, de 18 anos, é estudante da LEI e desde jovem desenvolveu um interesse pela IA e seu impacto transformador. Com o objetivo de aprofundar conhecimento na área, ingressou no ISEP, onde está a desenvolver um projeto inspirado na sua paixão por IA.</p>
+            <div class="social-icons">
+                <a href="https://instagram.com/pedrorodrigues" target="_blank" class="fa fa-instagram"></a>
+                <a href="https://twitter.com/pedrorodrigues" target="_blank" class="fa fa-twitter"></a>
+                <a href="https://linkedin.com/in/pedrorodrigues" target="_blank" class="fa fa-linkedin"></a>
+            </div>
         </div>
     </section>
 
-    <div class="back-button">
-        <a href="index.html">Voltar para a Página Inicial</a>
-    </div>
+    <script src="js/jquery.min.js"></script>
+    <script src="js/popper.min.js"></script>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/custom.js"></script>
 </body>
 </html>
