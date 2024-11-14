@@ -359,6 +359,7 @@ button {
 /* Banner Fim */
 
 /* Sobre Nós */
+
 .about_section {
     width: 100%;
     padding: 50px 0;
@@ -768,6 +769,190 @@ button {
 }
 
 /* Contactos Fim */
+
+
+
+.footer_section {
+    width: 100%;
+    float: left;
+    background-color: #252525;
+    height: auto;
+    padding: 95px 0px;
+}
+
+.useful_text {
+    width: 100%;
+    font-size: 24px;
+    color: #ffffff;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+.footer_text {
+    width: 100%;
+    float: left;
+    font-size: 14px;
+    color: #ffffff;
+    margin: 0px;
+}
+
+.footer_menu {
+    width: 100%;
+    float: left;
+}
+
+.footer_menu ul {
+    margin: 0px;
+    padding: 0px;
+}
+
+.footer_menu li {
+    font-size: 14px;
+    color: #ffffff;
+}
+
+.footer_menu li a {
+    color: #ffffff;
+}
+
+.footer_menu li a:hover {
+    color: #3877fd;
+}
+
+.dummy_text {
+    width: 30%;
+    float: left;
+    font-size: 14px;
+    color: #ffffff;
+    margin: 0px;
+}
+
+.location_text {
+    width: 100%;
+    float: left;
+}
+
+.location_text ul {
+    margin: 0px;
+    padding: 0px;
+}
+
+.location_text li {
+    font-size: 14px;
+    color: #ffffff;
+    padding: 0px 0px 5px 0px;
+}
+
+.location_text li a {
+    color: #ffffff;
+}
+
+.location_text li a:hover {
+    color: #3877fd;
+}
+
+.padding_left_10 {
+    padding-left: 10px;
+}
+.team-container {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 15px;
+}
+
+.team-member {
+    flex: 1;
+    margin: 0 10px;
+    text-align: center;
+    background-color: #f0f8ff;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    border: 2px solid #3877fd;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.team-member img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    display: block;
+    margin: 0 auto 10px;
+}
+
+.team-member h2 {
+    margin: 10px 0;
+    font-size: 1.2em;
+}
+
+.team-member p {
+    font-size: 0.9em;
+    line-height: 1.4;
+    text-align: justify;
+    margin: 0 auto;
+    padding: 10px;
+    word-break: break-word;
+    hyphens: auto;
+}
+
+.social-icons {
+    display: flex;
+    justify-content: center;
+    margin-top: 15px;
+}
+
+.social-icons a {
+    color: #3877fd;
+    font-size: 18px;
+    margin: 0 5px;
+    transition: color 0.3s;
+}
+
+.social-icons a:hover {
+    color: #000000;
+}
+.team-member {
+    flex: 1;
+    margin: 0 10px;
+    text-align: center;
+    background-color: #f0f8ff;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    border: 2px solid #3877fd;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: transform 0.3s ease, box-shadow 0.3s ease; /* Adiciona transição para um efeito suave */
+}
+
+.team-member:hover {
+    transform: scale(1.05); /* Aumenta o tamanho do cartão */
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3); /* Sombra mais intensa */
+}
+.team-member {
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Alinha o conteúdo ao centro */
+    justify-content: flex-start; /* Garante que o conteúdo comece do topo */
+    padding-top: 20px; /* Ajusta o espaço superior, se necessário */
+}
+
+.team-member img {
+    margin-top: 0; /* Remove margem superior se houver */
+}
+
+.team-member h2 {
+    margin-top: 10px; /* Ajuste de margem entre a imagem e o nome */
+    font-size: 1.2em;
+    text-align: center;
+}
+
 
 
 
