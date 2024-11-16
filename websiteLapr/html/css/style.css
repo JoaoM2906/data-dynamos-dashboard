@@ -955,3 +955,24 @@ button {
 .team-member p {
     min-height: 350px; /* Ajuste este valor conforme necessário */
 }
+/* Ajusta o espaçamento do título "Testemunho de Profissionais de Saúde" */
+.testemunhos-section h1 {
+    margin-top: 50px; /* Afasta o título para baixo */
+    margin-bottom: 30px; /* Dá espaço entre o título e os conteúdos abaixo */
+}
+
+/* Adiciona espaçamento entre o título e os testemunhos */
+.testemunhos-section .row {
+    margin-top: 20px; /* Move os testemunhos para baixo */
+}
+
+/* Alinha o texto corretamente e ajusta o espaçamento */
+.testemunho-item {
+    margin-top: 20px; /* Move cada bloco de testemunho para baixo */
+    text-align: center; /* Alinha texto e imagens ao centro */
+}
+
+/* Garante que as imagens têm espaço entre elas e os textos */
+.testemunho-item img {
+    margin-bottom: 15px; /* Espaço entre a imagem e o texto */
+}
