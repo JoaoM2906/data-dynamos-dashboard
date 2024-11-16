@@ -952,7 +952,6 @@ button {
     font-size: 1.2em;
     text-align: center;
 }
-
-
-
-
+.team-member p {
+    min-height: 350px; /* Ajuste este valor conforme necessário */
+}
